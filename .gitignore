@@ -43,3 +43,10 @@ target/
 build/
 dist/
 out/
+
+
+
+
+.pytest_cache/
+.ruff_cache/
+__pycache__/
