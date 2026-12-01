@@ -1,3 +1,5 @@
+![CI](https://github.com/TU-USUARIO/biblioteca/actions/workflows/ci.yml/badge.svg)
+
 # Biblioteca del aula
 
 Aplicación web sencilla para gestionar los libros de un aula: listar, buscar por título o autor, añadir, editar y borrar libros. Está hecha con Flask y guarda los datos en PostgreSQL.
